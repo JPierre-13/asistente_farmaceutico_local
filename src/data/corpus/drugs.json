@@ -1,0 +1,2082 @@
+[
+  {
+    "drug_id": "PAR001",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR002",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR003",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR004",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR005",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR006",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR007",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR008",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR009",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "PAR010",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU011",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU012",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU013",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU014",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU015",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU016",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU017",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU018",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU019",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "IBU020",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP021",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP022",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP023",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP024",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP025",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP026",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP027",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP028",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP029",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "NAP030",
+    "generic_name": "naproxeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC031",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC032",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC033",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC034",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC035",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC036",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC037",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC038",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC039",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "DIC040",
+    "generic_name": "diclofenaco",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP041",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP042",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP043",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP044",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP045",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP046",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP047",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP048",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP049",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "ASP050",
+    "generic_name": "aspirina",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR051",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR052",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR053",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR054",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR055",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR056",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR057",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR058",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR059",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "LOR060",
+    "generic_name": "loratadina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia",
+      "rinitis"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET061",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET062",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET063",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET064",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET065",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET066",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET067",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET068",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET069",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "CET070",
+    "generic_name": "cetirizina",
+    "category": "antihistaminico",
+    "indications": [
+      "alergia"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO071",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO072",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO073",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO074",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO075",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO076",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO077",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO078",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO079",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AMO080",
+    "generic_name": "amoxicilina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI081",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI082",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI083",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI084",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI085",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI086",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI087",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI088",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI089",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "AZI090",
+    "generic_name": "azitromicina",
+    "category": "antibiotico",
+    "indications": [
+      "infección"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME091",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME092",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME093",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME094",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME095",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME096",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME097",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME098",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME099",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  },
+  {
+    "drug_id": "OME100",
+    "generic_name": "omeprazol",
+    "category": "gastroprotector",
+    "indications": [
+      "acidez",
+      "reflujo"
+    ],
+    "contraindications": [
+      "hipersensibilidad"
+    ],
+    "precautions": [
+      "embarazo"
+    ],
+    "interactions": [],
+    "adult_dosage": {
+      "dose": "Consultar ficha técnica",
+      "frequency": "según criterio clínico",
+      "max_daily_dose": "variable"
+    }
+  }
+]

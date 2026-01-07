@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Tengo dolor de cabeza frecuente y fiebre leve. ¿Qué puedo hacer?",
+    "answer": "El dolor de cabeza acompañado de fiebre leve puede estar relacionado con una infección leve o fatiga. Para aliviar los síntomas, suele utilizarse paracetamol en dosis adecuadas. Si la fiebre o el dolor persisten, se recomienda consultar a un profesional de salud."
+  },
+  {
+    "question": "¿Puedo tomar ibuprofeno si tengo dolor muscular?",
+    "answer": "El ibuprofeno es un antiinflamatorio comúnmente utilizado para el dolor muscular. Sin embargo, no se recomienda en personas con problemas gástricos o renales. Es importante respetar la dosis indicada."
+  },
+  {
+    "question": "Soy alérgico a la aspirina, ¿qué alternativa tengo para la fiebre?",
+    "answer": "En caso de alergia a la aspirina, el paracetamol suele considerarse una alternativa para el manejo de la fiebre, siempre que no exista contraindicación. Consulte con un profesional si tiene dudas."
+  }
+]

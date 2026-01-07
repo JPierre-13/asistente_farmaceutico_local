@@ -1,0 +1,38 @@
+{
+  "SYMPTOM_QUERY": {
+    "description": "Consulta por síntomas generales",
+    "examples": [
+      "tengo dolor de cabeza",
+      "me duele el estómago",
+      "tengo fiebre"
+    ]
+  },
+  "DOSAGE_QUERY": {
+    "description": "Consulta por dosis de medicamentos",
+    "examples": [
+      "cuanta dosis de paracetamol",
+      "cada cuantas horas ibuprofeno"
+    ]
+  },
+  "ALLERGY_CHECK": {
+    "description": "Consulta relacionada con alergias",
+    "examples": [
+      "soy alérgico a la penicilina",
+      "reacción a medicamentos"
+    ]
+  },
+  "INTERACTION_CHECK": {
+    "description": "Consulta por interacciones medicamentosas",
+    "examples": [
+      "puedo mezclar ibuprofeno y alcohol",
+      "ibuprofeno con otros medicamentos"
+    ]
+  },
+  "GENERAL_ADVICE": {
+    "description": "Orientación farmacéutica general",
+    "examples": [
+      "que puedo tomar",
+      "recomendación general"
+    ]
+  }
+}

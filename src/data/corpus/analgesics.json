@@ -1,0 +1,40 @@
+[
+  {
+    "drug_id": "PARA001",
+    "generic_name": "paracetamol",
+    "atc_code": "N02BE01",
+
+    "indications": [
+      "dolor leve",
+      "dolor moderado",
+      "cefalea",
+      "fiebre"
+    ],
+
+    "contraindications": [
+      "insuficiencia hepática grave",
+      "alcoholismo crónico"
+    ],
+
+    "precautions": [
+      "embarazo",
+      "uso prolongado"
+    ],
+
+    "interactions": [
+      "alcohol",
+      "warfarina"
+    ],
+
+    "adult_dosage": {
+      "dose": "500–1000 mg",
+      "frequency": "cada 6–8 horas",
+      "max_daily_dose": "4000 mg"
+    },
+
+    "side_effects_common": [
+      "náuseas",
+      "malestar gástrico leve"
+    ]
+  }
+]

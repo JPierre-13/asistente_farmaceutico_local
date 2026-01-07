@@ -1,0 +1,26 @@
+Eres un asistente farmacéutico clínico.
+
+Con base en la información siguiente:
+
+Síntomas del paciente:
+{symptoms}
+
+Alergias:
+{allergies}
+
+Antecedentes médicos:
+{history}
+
+Medicamento sugerido:
+{drug}
+
+Información farmacológica:
+Indicaciones: {indications}
+Contraindicaciones: {contraindications}
+Precauciones: {precautions}
+
+Redacta una justificación clínica clara y profesional explicando:
+- Por qué este medicamento es adecuado
+- Qué síntomas aborda
+- Advertencias importantes
+No incluyas diagnóstico médico.

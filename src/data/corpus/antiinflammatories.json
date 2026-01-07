@@ -1,0 +1,30 @@
+[
+  {
+    "drug_id": "IBU001",
+    "generic_name": "ibuprofeno",
+    "atc_code": "M01AE01",
+
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+
+    "contraindications": [
+      "úlcera gástrica",
+      "alergia a AINEs",
+      "insuficiencia renal"
+    ],
+
+    "precautions": [
+      "hipertensión",
+      "embarazo"
+    ],
+
+    "adult_dosage": {
+      "dose": "400–600 mg",
+      "frequency": "cada 8 horas",
+      "max_daily_dose": "2400 mg"
+    }
+  }
+]

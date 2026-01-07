@@ -1,0 +1,16 @@
+{
+  "paracetamol": {
+    "indications": ["dolor", "fiebre"],
+    "contraindications": ["insuficiencia hepática"],
+    "allergy_warning": [],
+    "justification": "El paracetamol es un analgésico y antipirético de primera línea para dolor leve a moderado y fiebre.",
+    "dose": "500–1000 mg cada 6–8 horas (máx. 4 g/día en adultos)."
+  },
+  "ibuprofeno": {
+    "indications": ["dolor", "inflamación", "fiebre"],
+    "contraindications": ["úlcera gástrica", "insuficiencia renal"],
+    "allergy_warning": ["AINEs"],
+    "justification": "El ibuprofeno es un antiinflamatorio no esteroideo útil en dolor con componente inflamatorio.",
+    "dose": "400–600 mg cada 8 horas (máx. 2400 mg/día)."
+  }
+}

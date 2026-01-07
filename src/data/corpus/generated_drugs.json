@@ -1,0 +1,47 @@
+[
+  {
+    "drug_id": "PARA001",
+    "generic_name": "paracetamol",
+    "category": "analgesic",
+    "indications": [
+      "dolor",
+      "fiebre",
+      "cefalea"
+    ],
+    "contraindications": [
+      "insuficiencia hepática grave"
+    ],
+    "precautions": [
+      "embarazo",
+      "uso prolongado"
+    ],
+    "adult_dosage": {
+      "dose": "500–1000 mg",
+      "frequency": "cada 6–8 horas",
+      "max_daily_dose": "4000 mg"
+    }
+  },
+  {
+    "drug_id": "IBU001",
+    "generic_name": "ibuprofeno",
+    "category": "antiinflamatorio",
+    "indications": [
+      "dolor",
+      "inflamación",
+      "fiebre"
+    ],
+    "contraindications": [
+      "úlcera gástrica",
+      "alergia a AINEs"
+    ],
+    "precautions": [
+      "hipertensión",
+      "embarazo"
+    ],
+    "adult_dosage": {
+      "dose": "400–600 mg",
+      "frequency": "cada 8 horas",
+      "max_daily_dose": "2400 mg"
+    }
+  }
+]

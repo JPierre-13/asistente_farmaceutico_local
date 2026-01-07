@@ -1,0 +1,17 @@
+[
+  {
+    "drug": "paracetamol",
+    "category": "antipirético",
+    "indications": [
+      "fiebre",
+      "estado febril",
+      "fiebre asociada a infección leve"
+    ],
+    "contraindications": [
+      "insuficiencia hepática grave",
+      "alcoholismo crónico"
+    ],
+    "dose": "500–1000 mg cada 6–8 horas (adultos)",
+    "notes": "Primera línea para el tratamiento de la fiebre"
+  }
+]
